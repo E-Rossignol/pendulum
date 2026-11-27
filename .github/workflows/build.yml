@@ -48,7 +48,7 @@ jobs:
         export ANDROID_HOME=$HOME/.buildozer/android/platform/android-sdk
         yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
 
-- name: Build APK with Buildozer
+    - name: Build APK with Buildozer
       run: |
         cd $GITHUB_WORKSPACE
         ~/.local/bin/buildozer -v android debug
