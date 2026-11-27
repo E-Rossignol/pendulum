@@ -39,7 +39,7 @@ jobs:
 
     - name: Build APK with Buildozer
       run: |
-        cd /home/runner/work/pendulum_simulator
+        cd $GITHUB_WORKSPACE
         ~/.local/bin/buildozer -v android debug
 
     - name: Upload APK artifact
