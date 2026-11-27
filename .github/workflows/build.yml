@@ -26,11 +26,6 @@ jobs:
             zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev \
             automake g++ mingw-w64
 
-    - name: Install Buildozer
-      run: |
-        pip install --user buildozer
-        echo "$HOME/.local/bin" >> $GITHUB_PATH
-
     - name: Build APK with Buildozer
       uses: ArtemSBulgakov/buildozer-action@v1
       id: buildozer
