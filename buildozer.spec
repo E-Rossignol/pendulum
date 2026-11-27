@@ -167,7 +167,7 @@ android.build_aab = False
 android.release_artifact = apk
 
 # (str) The python-for-android branch to use (stable, master, develop)
-p4a.branch = stable
+p4a.branch = master
 
 # (str) OUYA Console specific
 # (str) OUYA console category (game, app)
