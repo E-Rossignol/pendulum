@@ -88,22 +88,22 @@ android.permissions = INTERNET
 #android.features = android.hardware.touchscreen
 
 # (int) Target Android API, should be as high as possible.
-#android.api = 33
+android.api = 33
 
 # (int) Minimum API your APK / AAB will support.
 android.minapi = 21
 
 # (int) Android SDK version to use
-#android.sdk = 33
+android.sdk = 33
 
-# (str) Android NDK version to use
-#android.ndk = 25b
+# (str) Android NDK version to use (use r25c for compatibility with python-for-android)
+android.ndk = 25c
 
 # (int) Android NDK API to use. This is the minimum API your app will support, it should usually match android.minapi.
-#android.ndk_api = 21
+android.ndk_api = 21
 
 # (bool) Use --private data storage (True) or --dir public storage (False)
-#android.private_storage = True
+android.private_storage = True
 
 # (str) Android NDK directory (if empty, it will be automatically downloaded.)
 #android.ndk_path =
@@ -116,10 +116,13 @@ android.minapi = 21
 
 # (bool) If True, then skip trying to update the Android sdk
 # This can be useful to avoid excess Internet downloads or to save time
-#android.skip_update = False
+android.skip_update = True
 
 # (bool) If True, then automatically accept SDK licenses
-#android.accept_sdk_license = False
+android.accept_sdk_license = True
+
+# (str) Android arch to build for (arm64-v8a, armeabi-v7a, x86, x86_64)
+android.arch = arm64-v8a
 
 # (str) Android entry point, default is ok for Kivy-based app
 #android.entrypoint = org.kivy.android.PythonActivity
@@ -164,7 +167,7 @@ android.build_aab = False
 android.release_artifact = apk
 
 # (str) The python-for-android branch to use (stable, master, develop)
-#p4a.branch = stable
+p4a.branch = stable
 
 # (str) OUYA Console specific
 # (str) OUYA console category (game, app)
@@ -192,7 +195,7 @@ android.release_artifact = apk
 #
 
 # (str) Log level (one of debug, info, warning, error, critical)
-log_level = info
+log_level = debug
 
 # (int) Display warning if buildozer is run as root (0 = False, 1 = True)
 warn_on_root = 1

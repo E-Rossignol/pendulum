@@ -37,17 +37,6 @@ jobs:
         pip install --user buildozer
         echo "$HOME/.local/bin" >> $GITHUB_PATH
 
-    - name: Accept Android SDK licenses
-      run: |
-        cd $GITHUB_WORKSPACE
-        yes | ~/.local/bin/buildozer -v android debug 2>&1 | head -20 || true
-        # The above will fail but will download SDK and prompt for licenses
-        # Now accept licenses
-        yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
-        # Set ANDROID_HOME if not set
-        export ANDROID_HOME=$HOME/.buildozer/android/platform/android-sdk
-        yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
-
     - name: Build APK with Buildozer
       run: |
         cd $GITHUB_WORKSPACE
