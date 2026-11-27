@@ -116,7 +116,7 @@ android.private_storage = True
 
 # (bool) If True, then skip trying to update the Android sdk
 # This can be useful to avoid excess Internet downloads or to save time
-android.skip_update = True
+android.skip_update = False
 
 # (bool) If True, then automatically accept SDK licenses
 android.accept_sdk_license = True
